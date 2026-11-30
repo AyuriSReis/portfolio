@@ -28,7 +28,7 @@
       "url": "https://ayurisreis.github.io/",
       "sameAs": [
         "https://www.linkedin.com/in/ayuri-reis-026317345/",
-        "https://github.com/ayurireiscentraldedados"
+        "https://github.com/AyuriSReis"
       ],
       "knowsAbout": ["Jornalismo de Dados", "Ciência de Dados", "Python", "R", "SQL", "Machine Learning", "ETL", "Web Scraping"]
     }
@@ -220,13 +220,38 @@
                     <button id="btn-reportagens" role="tab" aria-selected="true" aria-controls="content-reportagens" onclick="switchTab('reportagens')" class="text-ink pb-3 border-b-2 border-accent transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-accent">Reportagens</button>
                     <button id="btn-ferramentas" role="tab" aria-selected="false" aria-controls="content-ferramentas" onclick="switchTab('ferramentas')" class="text-ink-muted pb-3 border-b-2 border-transparent hover:text-accent hover:border-accent transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-accent">Ferramentas</button>
                 </div>
-                <span class="font-mono text-xs text-ink-muted uppercase tracking-widest hidden sm:inline-block">15 Publicações</span>
+                <span class="font-mono text-xs text-ink-muted uppercase tracking-widest hidden sm:inline-block">16 Publicações</span>
             </div>
 
             <!-- CONTEÚDO: REPORTAGENS -->
             <div id="content-reportagens" class="tab-content active" role="tabpanel" aria-labelledby="btn-reportagens">
                 <div class="flex flex-col">
                     
+                    <!-- Dossiê 0: Fraudes no Pix (2026) -->
+                    <article class="flex flex-col md:flex-row-reverse gap-6 md:gap-10 py-12 border-b border-gray-200 group items-center transition-colors">
+                        <div class="w-full md:w-5/12 shrink-0">
+                            <div class="aspect-video w-full border border-gray-200 overflow-hidden bg-gray-200">
+                                <a href="https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html" target="_blank" tabindex="-1">
+                                    <img src="Fotos reportagens/Fraudes no Pix.svg" alt="Gráfico sobre fraudes no Pix e devolução via MED" loading="lazy" class="w-full h-full object-cover foto-pb">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-7/12 flex flex-col items-start">
+                            <div class="font-mono text-xs text-ink-muted uppercase tracking-widest mb-3">24 de Abril de 2026</div>
+                            <h3 class="font-serif text-2xl md:text-3xl font-bold leading-tight mb-4">
+                                <a href="https://mais.opovo.com.br/reportagens-especiais/2026/07/24/a-cada-rs-100-em-golpes-no-pix-instituicoes-devolvem-apenas-rs-890.html" target="_blank" class="text-ink group-hover:text-accent transition-colors focus:outline-none">
+                                    A cada R$ 100 em golpes no Pix, instituições devolvem apenas R$ 8,90
+                                </a>
+                            </h3>
+                            <p class="font-sans text-ink-light text-base md:text-lg mb-6 leading-relaxed">
+                                Com dados abertos do Banco Central, a investigação revela que apenas 8,9% dos R$ 24,52 bilhões desviados em fraudes no Pix (2022–2026) foram recuperados via MED, com 7 em cada 10 pedidos rejeitados pelos bancos.
+                            </p>
+                            <a href="https://github.com/AyuriSReis/jornalismo-de-dados/blob/main/notebooks/01_fraudes_pix_med_bcb.ipynb" target="_blank" class="inline-flex items-center gap-2 border border-gray-300 px-4 py-2 text-xs font-mono uppercase tracking-wider text-ink hover:border-accent hover:text-accent transition-colors rounded-sm shadow-sm bg-white">
+                                <i class="ph ph-code font-bold text-sm"></i> Ver Metodologia
+                            </a>
+                        </div>
+                    </article>
+
                     <!-- Dossiê 1: Neymar (2026) -->
                     <article class="flex flex-col md:flex-row gap-6 md:gap-10 py-12 border-b border-gray-200 group items-center transition-colors">
                         <div class="w-full md:w-5/12 shrink-0">
@@ -680,6 +705,32 @@
                         </div>
                     </article>
 
+                    <article class="flex flex-col md:flex-row gap-6 md:gap-10 py-12 border-t border-gray-200 group items-center transition-colors">
+                        <div class="w-full md:w-5/12 shrink-0">
+                            <div class="aspect-video w-full border border-gray-200 overflow-hidden bg-gray-200">
+                                <a href="https://github.com/AyuriSReis/apurador-tse-realtime" target="_blank" tabindex="-1">
+                                    <img src="Fotos reportagens/Apurador TSE.svg" alt="Arquitetura do Pipeline Assíncrono de Apuração TSE em Tempo Real" loading="lazy" class="w-full h-full object-cover foto-pb">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-7/12 flex flex-col items-start">
+                            <h3 class="font-serif text-2xl md:text-3xl font-bold leading-tight mb-4">
+                                <a href="https://github.com/AyuriSReis/apurador-tse-realtime" target="_blank" class="text-ink group-hover:text-accent transition-colors focus:outline-none">
+                                    Apurador Eleitoral TSE em Tempo Real
+                                </a>
+                            </h3>
+                            <p class="font-sans text-ink-light text-base md:text-lg mb-6 leading-relaxed">
+                                Pipeline assíncrono em Python (asyncio + httpx) em 3 camadas com controle de concorrência Token Bucket (70 req/s), cache ETag e dashboard geoespacial em Streamlit + Plotly integrado às malhas municipais do IBGE.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-3 items-center">
+                                <a href="https://github.com/AyuriSReis/apurador-tse-realtime" target="_blank" class="inline-flex items-center gap-2 border border-gray-300 px-4 py-2 text-xs font-mono uppercase tracking-wider text-ink hover:border-accent hover:text-accent transition-colors rounded-sm shadow-sm bg-white">
+                                    <i class="ph ph-github-logo font-bold text-sm"></i> Ver Código & Arquitetura
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
                 </div>
             </div>
 
@@ -778,7 +829,7 @@
                     <a href="https://www.linkedin.com/in/ayuri-reis-026317345/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-gray-600 px-8 py-4 hover:border-white transition-colors w-full sm:w-auto rounded-sm bg-transparent">
                         <i class="ph ph-linkedin-logo text-xl" aria-hidden="true"></i> LinkedIn
                     </a>
-                    <a href="https://github.com/ayurireiscentraldedados" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-gray-600 px-8 py-4 hover:border-white transition-colors w-full sm:w-auto rounded-sm bg-transparent">
+                    <a href="https://github.com/AyuriSReis" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border border-gray-600 px-8 py-4 hover:border-white transition-colors w-full sm:w-auto rounded-sm bg-transparent">
                         <i class="ph ph-github-logo text-xl" aria-hidden="true"></i> GitHub
                     </a>
                 </div>
