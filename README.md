@@ -1,36 +1,27 @@
 <div align="center">
-  <img src="./assets/repo-banner.svg" width="100%" alt="Site Portfólio — Ayuri Reis" />
-  <br/><br/>
-  <a href="https://ayurisreis.github.io/portfolio/"><img src="https://img.shields.io/badge/ACESSAR%20SITE-AYURISREIS.GITHUB.IO%2FPORTFOLIO-10141B?style=for-the-badge&labelColor=DC2626" alt="Site Online" /></a>&nbsp;
-  <a href="https://github.com/AyuriSReis/jornalismo-de-dados"><img src="https://img.shields.io/badge/NOTEBOOKS-JORNALISMO--DE--DADOS-10141B?style=for-the-badge&labelColor=171C26" alt="Notebooks" /></a>&nbsp;
-  <a href="https://github.com/AyuriSReis/apurador-tse-realtime"><img src="https://img.shields.io/badge/ENGENHARIA-APURADOR--TSE--REALTIME-10141B?style=for-the-badge&labelColor=171C26" alt="Apurador TSE" /></a>
+  <img src="./assets/repo-banner.svg" width="100%" alt="Portfólio — Ayuri Reis" />
 </div>
+
 <br/>
 
-Código-fonte do site de portfólio profissional de **Ayuri Reis** — Cientista de Dados especializado em obtenção, raspagem, engenharia e análise estatística de dados públicos para investigações guiadas por evidências (**Vencedor do Prêmio Cláudio Weber Abramo de Jornalismo de Dados 2025 — Categoria Dados Abertos**).
+Código da minha página pessoal publicada em **[ayurisreis.github.io/portfolio](https://ayurisreis.github.io/portfolio/)**.
 
----
+O site reúne reportagens guiadas por dados que produzi na Central de Dados O POVO+ (com link direto para cada texto e para o respectivo código em Python), além de projetos de engenharia de dados, APIs e mapas interativos.
 
-## ✨ Destaques do Portfólio
+## Organização
 
-- **16+ Investigações Guiadas por Dados**: Reportagens especiais com link direto para as publicações e para os notebooks metodológicos em Python.
-- **Ferramentas & Pipelines de Dados**:
-  - **Agregador de Pesquisas Eleitorais**: Pipeline estatístico de padronização e cálculo de médias móveis ponderadas.
-  - **Preço Comparado Nordeste**: Fluxo ponta a ponta de extração, limpeza e monitoramento regional de inflação da cesta básica.
-  - **Apurador Eleitoral TSE em Tempo Real**: Pipeline assíncrono (`asyncio` + `httpx` + `Streamlit`) disponível em [`AyuriSReis/apurador-tse-realtime`](https://github.com/AyuriSReis/apurador-tse-realtime).
-- **Design Editorial & Acessibilidade**: Interface inspirada em publicações editoriais clássicas (*Lora* + *Inter* + *Fira Code*), navegação por teclado, *ScrollSpy*, player de vídeo customizado e metadados estruturados (`Schema.org / JSON-LD`).
+- **`index.html`** — Página única em HTML, Tailwind CSS e JavaScript puro, dividida entre *Reportagens*, *Ferramentas* e o registro do *Prêmio Cláudio Weber Abramo 2025*.
+- **`Fotos reportagens/`** — Capas das matérias, fotos e vídeo do anúncio da premiação.
 
----
+## Repositórios ligados ao site
 
-## 🔗 Repositórios Relacionados
+- [`jornalismo-de-dados`](https://github.com/AyuriSReis/jornalismo-de-dados) — Os 17 notebooks (`.ipynb`) e as 19 bases de dados das reportagens listadas na página.
+- [`eleicoes-2026-repo`](https://github.com/AyuriSReis/eleicoes-2026-repo) — Mapa interativo dos 6.647 locais de votação do Ceará e agregador de pesquisas.
+- [`apurador-tse-realtime`](https://github.com/AyuriSReis/apurador-tse-realtime) e [`eleicoes-2026-int`](https://github.com/AyuriSReis/eleicoes-2026-int) — Coletores e painéis de acompanhamento da apuração do TSE.
+- [`interface-grafica`](https://github.com/AyuriSReis/interface-grafica) — API pública e consulta visual de acidentes nas BRs do Ceará (projeto feito em grupo na UFC).
+- [`gabarito-enem-2026`](https://github.com/AyuriSReis/gabarito-enem-2026) — Consulta de gabarito e simulador de acertos do ENEM 2026.
 
-- 📊 [**`AyuriSReis/jornalismo-de-dados`**](https://github.com/AyuriSReis/jornalismo-de-dados) — Todos os 17 Jupyter Notebooks (`.ipynb`) em Python, as 19 bases de dados tratadas (CSV, Parquet, GeoJSON, Shapefiles) e documentação metodológica.
-- 🗳️ [**`AyuriSReis/apurador-tse-realtime`**](https://github.com/AyuriSReis/apurador-tse-realtime) — Sistema assíncrono de ingestão em 3 camadas da API oficial do TSE com *Token Bucket* rate limiter e dashboard geoespacial em Streamlit + Plotly.
+## Contato
 
----
-
-## 📬 Contato
-
-- **E-mail:** [areiscontatoprofissional@gmail.com](mailto:areiscontatoprofissional@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ayuri-reis-026317345](https://www.linkedin.com/in/ayuri-reis-026317345/)
-- **GitHub:** [github.com/AyuriSReis](https://github.com/AyuriSReis)
+- E-mail: [areiscontatoprofissional@gmail.com](mailto:areiscontatoprofissional@gmail.com)
+- LinkedIn: [linkedin.com/in/ayuri-reis-026317345](https://www.linkedin.com/in/ayuri-reis-026317345/)
