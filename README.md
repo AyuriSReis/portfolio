@@ -1,8 +1,11 @@
-# 🌐 Portfólio Web — Ayuri Reis | Ciência de Dados & Jornalismo Investigativo
-
-[![Portfólio Online](https://img.shields.io/badge/Acessar%20Site-ayurisreis.github.io%2Fportfolio-B91C1C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ayurisreis.github.io/portfolio/)
-[![Repositório de Dados & Notebooks](https://img.shields.io/badge/Notebooks%20%26%20Bases-jornalismo--de--dados-111111?style=for-the-badge&logo=github)](https://github.com/AyuriSReis/jornalismo-de-dados)
-[![Apurador TSE Realtime](https://img.shields.io/badge/Engenharia%20de%20Dados-apurador--tse--realtime-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/AyuriSReis/apurador-tse-realtime)
+<div align="center">
+  <img src="./assets/repo-banner.svg" width="100%" alt="Site Portfólio — Ayuri Reis" />
+  <br/><br/>
+  <a href="https://ayurisreis.github.io/portfolio/"><img src="https://img.shields.io/badge/ACESSAR%20SITE-AYURISREIS.GITHUB.IO%2FPORTFOLIO-10141B?style=for-the-badge&labelColor=DC2626" alt="Site Online" /></a>&nbsp;
+  <a href="https://github.com/AyuriSReis/jornalismo-de-dados"><img src="https://img.shields.io/badge/NOTEBOOKS-JORNALISMO--DE--DADOS-10141B?style=for-the-badge&labelColor=171C26" alt="Notebooks" /></a>&nbsp;
+  <a href="https://github.com/AyuriSReis/apurador-tse-realtime"><img src="https://img.shields.io/badge/ENGENHARIA-APURADOR--TSE--REALTIME-10141B?style=for-the-badge&labelColor=171C26" alt="Apurador TSE" /></a>
+</div>
+<br/>
 
 Código-fonte do site de portfólio profissional de **Ayuri Reis** — Cientista de Dados especializado em obtenção, raspagem, engenharia e análise estatística de dados públicos para investigações guiadas por evidências (**Vencedor do Prêmio Cláudio Weber Abramo de Jornalismo de Dados 2025 — Categoria Dados Abertos**).
 
